@@ -1,7 +1,6 @@
-⚠️ This project has been moved to Codeberg: [https://codeberg.org/mamila/LumiPlayer](https://codeberg.org/mamila/LumiPlayer)
+This GitHub repository contains documentation only.
 
-All new commits and updates will be maintained there.
-
+The full source code is hosted on Codeberg [https://codeberg.org/mamila/LumiPlayer](https://codeberg.org/mamila/LumiPlayer), an EU-based hosting service, chosen for data sovereignty and security considerations.
 
 
 
